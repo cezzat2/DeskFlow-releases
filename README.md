@@ -1,23 +1,16 @@
-# Desk Flow – downloads
+# Desk Flow is now Desklace
 
-**One mouse and keyboard for two computers.** Move the cursor off the edge of one screen and keep working on
-the other computer – with your clipboard, files, sound and even whole windows coming along.
+**Desk Flow has a new name: Desklace.** Downloads and updates now live at
+**[cezzat2/Desklace-releases](https://github.com/cezzat2/Desklace-releases)**, and the website is
+**[desklace.pages.dev](https://desklace.pages.dev)**.
 
-This repository only hosts the **releases** of Desk Flow: the installer and the signed update files the app
-downloads by itself. It contains no source code.
+Get **`Desklace.exe`** from the [latest Desklace release](https://github.com/cezzat2/Desklace-releases/releases/latest).
 
-## Download
+Already have Desk Flow installed? You don't need to do anything: it updates itself to Desklace (release
+[v0.9.4](https://github.com/cezzat2/DeskFlow-releases/releases/tag/v0.9.4) here) and keeps its settings and
+paired computers.
 
-Get **`DeskFlow.exe`** from the [latest release](https://github.com/cezzat2/DeskFlow-releases/releases/latest)
-and run it on **both** computers. The *Desk Flow Setup* wizard walks you through the install – no
-administrator rights needed.
-
-- Windows 10 or 11, 64-bit. macOS is coming soon.
-- Both computers on the same network. If Windows Firewall asks, allow Desk Flow on **private networks**.
-- Windows may show a SmartScreen warning because the app isn't code-signed yet: click *More info → Run anyway*.
-
-Desk Flow keeps itself up to date from this page. Every update is checked against a signed manifest
-(`deskflow-release.json`) before it is used.
+This repository is archived. It stays online so that older Desk Flow copies can still find that update.
 
 ## License
 
